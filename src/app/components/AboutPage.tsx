@@ -27,6 +27,15 @@ const MINI_STARS: [number, number, number][] = [
 
 const experiences = [
   {
+    title: "Women in Trading & Technology Programme",
+    org: "IMC Trading",
+    period: "Dec 2026",
+    bullets: [
+      "Selected amongst 25 girls from all IIT's in IMC's Women in Trading & Technology programme through a multi-stage process: resume screening, an online assessment (trading/quant and coding) and an HR interview.",
+      "Spent two days at IMC's office learning how a market maker works through live trading games, a trading simulator and Python workshops. My team built an automated trading bot that finished 3rd in the simulation and was the first team to finish coding and make a trade. I also worked with traders, researchers, software engineers and the execution team to value a simulated business.",
+      ],
+  },
+  {
     title: "Research Intern — Computer Vision in Healthcare",
     org: "IIT Kharagpur (Prof. Jiaul Hoque Paik)",
     period: "April 2026 – July 2026",
@@ -39,7 +48,7 @@ const experiences = [
   {
     title: "Research Intern | EEG-based Memory Reconstruction using ML",
     org: "EchoLab, University of Texas, Dallas",
-    period: "July 2026 - Present",
+    period: "Aug 2026 - Sept 2026",
     bullets: [
       "Developed modules for multimodal fusion of EEG features and structured memory descriptions for neural decoding.",
       "Investigating feature extraction pipelines for EEG and conditioning mechanisms for generative image/video reconstruction.",
